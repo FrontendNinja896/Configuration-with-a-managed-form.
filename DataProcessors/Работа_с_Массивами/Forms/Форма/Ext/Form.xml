@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Работа с массивами</v8:content>
+		</v8:item>
+	</Title>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ПерваяГруппа" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Первая группа</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Первая группа</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="ПерваяГруппаРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<InputField name="КоличествоЭлементов" id="3">
+					<DataPath>Объект.КоличествоЭлементов</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="КоличествоЭлементовКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="КоличествоЭлементовРасширеннаяПодсказка" id="5"/>
+				</InputField>
+				<InputField name="МинимальноеЗначение" id="17">
+					<DataPath>Объект.МинимальноеЗначение</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="МинимальноеЗначениеКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="МинимальноеЗначениеРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="МаксимальноеЗначение" id="6">
+					<DataPath>Объект.МаксимальноеЗначение</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="МаксимальноеЗначениеКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="МаксимальноеЗначениеРасширеннаяПодсказка" id="8"/>
+				</InputField>
+				<InputField name="Сумма" id="9">
+					<DataPath>Объект.Сумма</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СуммаКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="СуммаРасширеннаяПодсказка" id="11"/>
+				</InputField>
+				<InputField name="СреднееЗначение" id="12">
+					<DataPath>Объект.СреднееЗначение</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СреднееЗначениеКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="СреднееЗначениеРасширеннаяПодсказка" id="14"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Button name="Сгенерировать" id="15">
+			<Type>UsualButton</Type>
+			<DefaultButton>true</DefaultButton>
+			<CommandName>Form.Command.Сгенерировать</CommandName>
+			<ExtendedTooltip name="СгенерироватьРасширеннаяПодсказка" id="16"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.Работа_с_Массивами</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сгенерировать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сгенерировать</Action>
+		</Command>
+	</Commands>
+</Form>

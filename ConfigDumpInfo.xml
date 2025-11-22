@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Configuration.Конфигурация" id="4660cf06-c611-4b39-9836-906b8674054e" configVersion="4850ff40004a7d42a8b3727484064fc800000000"/>
+		<Metadata name="DataProcessor.Работа_с_Массивами" id="a8950e36-d021-4f7f-86a2-1082735d93bb" configVersion="db68fff1e851484c9d93607377d8a6cb00000000">
+			<Metadata name="DataProcessor.Работа_с_Массивами.Attribute.МаксимальноеЗначение" id="2a6a77cf-ee6e-424b-b855-e2b580f45f3c"/>
+			<Metadata name="DataProcessor.Работа_с_Массивами.Attribute.СреднееЗначение" id="3d6b34cf-df22-4a11-b606-49e4512c1aee"/>
+			<Metadata name="DataProcessor.Работа_с_Массивами.Attribute.Сумма" id="c39e4151-abb0-46e2-a4a8-c42a48f2c6c9"/>
+			<Metadata name="DataProcessor.Работа_с_Массивами.Attribute.КоличествоЭлементов" id="c902522f-e75e-484c-8db5-cd9d61432992"/>
+			<Metadata name="DataProcessor.Работа_с_Массивами.Attribute.МинимальноеЗначение" id="f7c5c3c8-ca07-47dc-bd3e-531102ad571f"/>
+		</Metadata>
+		<Metadata name="DataProcessor.Работа_с_Массивами.Form.Форма" id="23b67243-916d-495e-a1f0-5359b2080a4c" configVersion="adf415561f929b45b9ef0060112824d800000000"/>
+		<Metadata name="DataProcessor.Работа_с_Массивами.Form.Форма.Form" id="23b67243-916d-495e-a1f0-5359b2080a4c.0" configVersion="eb63febc9cc50045b39fb52771c2248a00000000"/>
+		<Metadata name="Language.Русский" id="ea836cba-9e6c-4499-8c50-85eaaa722de8" configVersion="62037c68f65d7b4683089e93b1cb716300000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
